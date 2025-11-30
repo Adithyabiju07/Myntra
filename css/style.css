@@ -1,0 +1,346 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+
+.head{
+    height: 80px;
+}
+
+.logo{
+    height: 80px;
+    width: 80px;
+    margin-right: 50px;
+}
+
+.search{
+    width: 400px;
+}
+
+.icon{
+    margin-left: 15px;
+}
+
+.menu{
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.navbar-expand-lg .navbar-nav .myntra-dropdown {
+    position: absolute;
+    width: 270px;
+    padding: 20px;
+    line-height: 35px;
+    margin-top: 9px;
+    border-radius: 0;
+    border: 1px solid #fff;
+    box-shadow: 1px 1px 7px #a3a0a0;
+}
+
+.dropdown-toggle::after{
+    display: none;
+}
+
+.button{
+    padding: 10px;
+    border: solid 1px red;
+}
+
+/* BANNER */
+
+.banner1{
+    width: 1300px;
+}
+
+/* SPONSOR */
+
+.box{
+    height: 100px;
+    width: 100%;
+    border: 1px solid orange;
+    border-radius: 50px;
+}
+
+.sponsor{
+    margin-top: 35px;
+    margin-left: 40px;
+    font-weight: bold;
+    padding-right: 20px;
+}
+
+.sponsor-img{
+    height: 80px;
+    padding-top: 10px;
+}
+
+.sbi{
+    margin-left: 200px;
+    height: 85px;
+    padding-top: 5px;
+}
+
+.box-text{
+    font-weight: bold;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+.discount{
+    font-size: 35px;
+    margin-bottom: -5px;
+}
+
+.discount-sub{
+    font-size: 18px;
+}
+
+/* POCKET FRIENDLY PRICES */
+
+.heading1{
+    font-size: 45px;
+    font-weight: bold;
+    text-align: center;
+    color: rgba(184, 77, 38, 0.79);
+}
+
+.pocket-img{
+    width: 150px;
+    height: 400px;
+    padding: 5px;
+}
+
+.slider-image{
+    position: relative;
+}
+
+.slider-text{
+    position: relative;
+    bottom: 60px;
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    left: 80px;
+}
+
+/* DEALS */
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.card-img{
+    width: 199px;
+    height: 300px;
+}
+
+.card-border{
+    border: 5px solid chocolate;
+    border-radius: 10px;
+    height: 460px;
+    width: 13rem;
+}
+
+.card-text-sub{
+    padding-left: 20px;
+    font-size: 20px;
+}
+
+.card-text-sub span{
+    font-weight: bold;
+    text-align: center;
+    font-size: 20px;
+}
+
+.colour{
+    background-color: chocolate;
+}
+
+/* FOOTER */
+
+.foot{
+    height: 50px;
+}
+
+.copyright{
+    padding-left: 500px;
+}
+
+/* REGISTER */
+
+.menu-right-register{
+    margin-left: 50px;
+}
+
+.bg-colour{
+    background-color: rgb(252, 224, 230);
+    padding-top: 10px;
+}
+
+.align{
+    margin-left: 550px;
+    margin-top: 50px;
+    height: 700px;
+    width: 25rem;
+}
+
+.mobile{
+    padding: 5px;
+    border: 1px solid gray;
+    padding-right: 100px;
+    margin-bottom:  30px;
+}
+
+.checkbox{
+    margin-top: 15px;
+}
+
+.checkbox-text{
+    font-size: 14px;
+    font-weight: bold;
+    color: rgb(88, 85, 85);
+}
+
+.terms{
+    text-decoration: none;
+    color: rgb(224, 41, 87)
+}
+
+.btn{
+    padding-left: 130px;
+    background-color: gray;
+    color: white;
+    padding-right: 130px;
+    border-radius: 0px;
+}
+
+.help{
+    font-size: 13px;
+}
+
+.help-link{
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* ADMIN */
+
+.card-size{
+    margin-left: 550px;
+    margin-top: 100px;
+    height: 450px;
+    width: 25rem;
+}
+
+.bg-colour-admin{
+    background-color: rgb(200, 88, 19);
+    padding-top: 10px;
+    height: 729px;
+}
+
+/* PRODUCT */
+
+.product-img{
+    width: 350px;
+    height: 550px;
+    padding: 10px
+}
+
+.product-desc{
+    font-size: 20px;
+    color: #a3a0a0;
+}
+
+.rating-box{
+    height: 30px;
+    width: 80px;
+    border: 1px solid;
+    margin-right: 10px;
+}
+
+.rating-value{
+    text-align: center;
+}
+
+.rating-value i{
+    color: gold;
+    padding: 5px;
+}
+
+.prod-price{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.prod-price span{
+    text-decoration: line-through;
+    padding-right: 10px;
+    color: red;
+}
+
+.prod-tax{
+    font-size: 15px;
+    font-weight: bold;
+    color: green;
+    margin-bottom: 120px;
+}
+
+.prod-btn{
+    height: 50px;
+    width: 150px;
+    border: 1px solid orangered;
+}
+
+
+/* BAG */
+
+.bag{
+    margin-left: 600px;
+    color: #f10751;
+    font-size: 80px;
+}
+
+.btm{
+    margin-top: 150px;
+}
+
+.checktxt{
+    margin-left: 530px;
+    font-size: 25px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: 500;
+    
+}
+
+.checksub{
+    font-size:15px;
+    margin-left: 490px;
+    color: #a3a0a0;
+    font-weight: 400;
+}
+
+.checkbtn{
+    margin-left: 470px;
+    border: 2px solid rgb(235, 24, 182);
+    
+    color: #f41369;
+    padding: 10px;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-top: 30px;
+    font-weight: 600px;
+}
+
+.secure{
+    font-size: 30px;
+    margin-right: 50px;
+    color: rgb(0, 255, 157);
+}
+
+.securetxt{
+    color: #6b6868;
+    margin-right: 20px;
+}
